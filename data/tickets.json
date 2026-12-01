@@ -432,6 +432,93 @@
       "memberOnly": false,
       "officialUrl": "#",
       "lastChecked": "2026-11-21"
+    },
+    {
+      "id": "kippu-828130",
+      "name": "東急線ワンデーパス（PASMO）",
+      "companies": [
+        "東急",
+        "横浜高速鉄道(みなとみらい線)"
+      ],
+      "areas": [
+        "関東甲信"
+      ],
+      "type": "フリーパス",
+      "medium": "ICカード",
+      "price": {
+        "adult": 780,
+        "child": 390
+      },
+      "weekdays": [
+        "月",
+        "火",
+        "水",
+        "木",
+        "金",
+        "土",
+        "日",
+        "祝"
+      ],
+      "usageArea": "東急・横浜高速全線",
+      "salePeriod": {
+        "from": null,
+        "to": null
+      },
+      "usagePeriod": {
+        "from": null,
+        "to": null
+      },
+      "description": "東急線と横浜高速鉄道が全線乗り放題。乗り鉄にもぜひ！",
+      "notes": [
+        "モバイルPASMOやPASMO以外では発行不可",
+        "QSKIPで割引あり、QR乗車券になるのでお好みで"
+      ],
+      "memberOnly": false,
+      "officialUrl": "#",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "kippu-729392",
+      "name": "東急線ワンデーパス（QSKIP）",
+      "companies": [
+        "東急",
+        "横浜高速鉄道(みなとみらい線)"
+      ],
+      "areas": [
+        "関東甲信"
+      ],
+      "type": "フリーパス",
+      "medium": "QR",
+      "price": {
+        "adult": 740,
+        "child": 370
+      },
+      "weekdays": [
+        "月",
+        "火",
+        "水",
+        "木",
+        "金",
+        "土",
+        "日",
+        "祝"
+      ],
+      "usageArea": "東急・横浜高速全線",
+      "salePeriod": {
+        "from": null,
+        "to": null
+      },
+      "usagePeriod": {
+        "from": null,
+        "to": null
+      },
+      "description": "東急線と横浜高速鉄道が全線乗り放題。乗り鉄にもぜひ！",
+      "notes": [
+        "PASMOタイプと発売額が異なります"
+      ],
+      "memberOnly": false,
+      "officialUrl": "#",
+      "lastChecked": "2026-12-01"
     }
   ]
 }
